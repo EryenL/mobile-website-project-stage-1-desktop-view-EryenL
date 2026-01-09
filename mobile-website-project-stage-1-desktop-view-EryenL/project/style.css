@@ -1,0 +1,90 @@
+body {
+    background-color: #535950;
+    color: #ffffff;
+    margin: 0;
+}
+a {
+    color:#a4db8c;
+}
+a:hover {
+    color: #7ed957;
+}
+header {
+    height: 100vh;
+    background-image: url("images/DarkerHeroes.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    padding: .5em 1em;
+}
+header.mario {
+    background-image: url("images/DarkerMario.png");    
+}
+header.pokemon {
+    background-image: url("images/DarkerPokemon.png");    
+}
+header.dk {
+    background-image: url("images/DarkerDK.png");    
+}
+hgroup {
+    margin-top: 15%;
+    margin-left: 4em;
+    font-size: 200%;
+    padding: .5em 1em;
+    width: 25.4em;
+    color:rgb(255, 255, 255);
+    text-shadow: 0 0 1em rgb(40, 44, 61);
+}
+h1 {
+    color: #ffffff;
+    text-shadow: 2px 2px #4e4040;    
+}
+figure {
+    float: left;
+    width: 450px;
+    margin-right: 1em;
+    padding: .5em 1em;
+    background-color: #7ed957;
+    color: #252730;
+}
+figure img {
+    width: 100%
+}
+h2 {
+    clear: both;
+    font-size: 285%;
+}
+p {
+    max-width: 40em;
+}
+section {
+    width: 100%;
+    margin: 0 auto;
+    padding: .5em 1em;
+}
+section.aside-left {
+    flex-direction: column-reverse;
+}
+aside {
+    width: 35em;
+    padding: .5em 1em;
+}
+article {
+    width: 70em;
+    padding: .5em 1em;
+}
+nav {
+    padding: .5em 1em;
+    position: fixed;
+    top: 0;
+    width: 60%;
+    right: -1em;
+    margin: 0;
+    overflow: initial;
+}
+footer {
+    padding: .5em 1em;
+}
+main {
+    padding: .5em 1em;
+}
